@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+/* @mixin breakpointMobile($break: 0) {
+	@media (min-width: $break) {
+		@content;
+	}
+} */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  /* border: 1px solid green; */
+}
+
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  scroll-behavior: smooth;
+  /* @include breakpointDesktop(480px) {
+  	font-size: 12px;
+  } */
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-family: "Outfit", sans-serif;
+  background: hsl(212, 45%, 89%);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+}
+
+img {
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}
+
+main {
+  display: block !important;
+}
+
+p {
+  font-size: 15px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 16px;
+  /* border: 1px solid red; */
+}
+
+.img-fluid {
+  width: 100%;
+  height: auto;
+}
+
+.card {
+  width: 320px;
+  background: hsl(0, 0%, 100%);
+  padding: 16px 16px 40px 16px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.card img {
+  border-radius: 10px;
+}
+.card div {
+  text-align: center;
+}
+.card div h1 {
+  font-size: 22px;
+  color: hsl(218, 44%, 22%);
+  margin-bottom: 16px;
+}
+.card div p {
+  color: hsl(216, 15%, 48%);
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+}
+
+footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  text-align: center;
+}
+footer a {
+  color: hsl(216, 15%, 48%);
+}

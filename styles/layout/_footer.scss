@@ -1,0 +1,12 @@
+@use '../abstracts' as *;
+
+footer {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 32px 16px;
+	text-align: center;
+
+	a {
+		color: $color-slate-500;
+	}
+}
