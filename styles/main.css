@@ -46,11 +46,11 @@ button {
 }
 
 main {
-  display: block !important;
+  display: block;
 }
 
 p {
-  font-size: 15px;
+  font-size: 0.938rem;
 }
 
 .container {
@@ -59,7 +59,7 @@ p {
   align-items: center;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 0 1rem;
   /* border: 1px solid red; */
 }
 
@@ -81,26 +81,28 @@ p {
 }
 
 .card {
-  width: 320px;
+  max-width: 320px;
   background: hsl(0, 0%, 100%);
-  padding: 16px 16px 40px 16px;
+  padding: 1rem 1rem 2.5rem 1rem;
   border-radius: 20px;
+}
+.card__figure {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 1.5rem;
 }
-.card img {
+.card__figure img {
   border-radius: 10px;
 }
-.card div {
+.card__content {
   text-align: center;
 }
-.card div h1 {
-  font-size: 22px;
+.card__content h1 {
+  font-size: 1.375rem;
   color: hsl(218, 44%, 22%);
-  margin-bottom: 16px;
+  margin-block-end: 1rem;
 }
-.card div p {
+.card__content p {
   color: hsl(216, 15%, 48%);
   line-height: 1.4;
   letter-spacing: 0.2px;
@@ -109,7 +111,7 @@ p {
 footer {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 32px 16px;
+  padding: 2rem 1rem;
   text-align: center;
 }
 footer a {

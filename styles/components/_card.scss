@@ -1,25 +1,28 @@
 @use '../abstracts' as *;
 
 .card {
-	width: 320px;
+	max-width: 320px;
 	background: $color-white;
-	padding: 16px 16px 40px 16px;
+	padding: 1rem 1rem 2.5rem 1rem;
 	border-radius: 20px;
-	display: flex;
-	flex-direction: column;
-	gap: 24px;
 
-	img {
-		border-radius: 10px;
+	&__figure {
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+
+		img {
+			border-radius: 10px;
+		}
 	}
 
-	div {
+	&__content {
 		text-align: center;
 
 		h1 {
-			font-size: 22px;
+			font-size: 1.375rem;
 			color: $color-slate-900;
-			margin-bottom: 16px;
+			margin-block-end: 1rem;
 		}
 
 		p {
