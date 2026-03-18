@@ -19,8 +19,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution URL](https://www.frontendmentor.io/solutions/qr-code-component-using-sass-css-HspruCL8A0)
+- Live Site URL: [Live site URL](https://joao0330.github.io/qr-code-component-frontendmentor/)
 
 ## My process
 
